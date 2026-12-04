@@ -50,7 +50,7 @@
   display: block;
   margin-top: .12em;
   color: var(--studio-olive);
-  font: italic 400 clamp(40px, 6.5vw, 88px)/.98 "Cormorant Garamond", Georgia, serif;
+  font: italic 400 clamp(45px, 7.3vw, 100px)/.98 "Cormorant Garamond", Georgia, serif;
   letter-spacing: -.045em;
 }
 
