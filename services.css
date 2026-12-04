@@ -189,6 +189,10 @@
     white-space: normal;
   }
 
+  .services-page-intro h1 span {
+    font-size: 1.055em;
+  }
+
   .services-page-intro h1 em {
     display: block;
     margin-top: .06em;
