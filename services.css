@@ -41,7 +41,7 @@
 .services-page-intro h1 span {
   display: block;
   font-family: "Services Tan Pearl", "Cormorant Garamond", Georgia, serif;
-  font-size: clamp(42px, 8vw, 112px);
+  font-size: clamp(36px, 6.3vw, 88px);
   line-height: 1.02;
   letter-spacing: -.045em;
 }
@@ -50,7 +50,7 @@
   display: block;
   margin-top: .12em;
   color: var(--studio-olive);
-  font: italic 400 clamp(45px, 7.3vw, 100px)/.98 "Cormorant Garamond", Georgia, serif;
+  font: italic 400 clamp(46px, 8vw, 112px)/.98 "Cormorant Garamond", Georgia, serif;
   letter-spacing: -.045em;
 }
 
