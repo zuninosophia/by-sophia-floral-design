@@ -126,8 +126,8 @@
   object-fit: cover;
 }
 
-#weddings .services-feature-photo img {
-  aspect-ratio: 3 / 2;
+:is(#weddings, #celebrations) .services-feature-photo img {
+  aspect-ratio: auto;
 }
 
 .services-feature-photo figcaption {
