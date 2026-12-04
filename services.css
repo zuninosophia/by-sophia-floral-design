@@ -179,6 +179,22 @@
 }
 
 @media (max-width: 750px) {
+  .services-page-intro {
+    padding-block: 56px 42px;
+  }
+
+  .services-page-intro h1 {
+    margin-block: 24px 20px;
+    font-size: clamp(24px, 9.5vw, 65px);
+    white-space: normal;
+  }
+
+  .services-page-intro h1 em {
+    display: block;
+    margin-top: .06em;
+    line-height: .84;
+  }
+
   .services-feature,
   .services-feature--reverse {
     grid-template-columns: minmax(0, 1fr);
