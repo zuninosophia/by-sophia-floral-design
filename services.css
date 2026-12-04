@@ -66,8 +66,8 @@
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   grid-template-areas: "image copy";
   align-items: center;
-  gap: clamp(36px, 8vw, 135px);
-  padding-block: clamp(36px, 6vw, 92px);
+  gap: clamp(28px, 5vw, 76px);
+  padding-block: clamp(26px, 3.5vw, 50px);
   border-top: 1px solid var(--line);
   scroll-margin-top: 14px;
 }
@@ -86,8 +86,8 @@
 }
 
 .services-feature h2 {
-  margin: 20px 0 22px;
-  font-size: clamp(43px, 5vw, 74px);
+  margin: 14px 0 16px;
+  font-size: clamp(34px, 4.2vw, 60px);
 }
 
 .services-feature-description {
@@ -95,8 +95,8 @@
 }
 
 .services-offerings {
-  margin-top: 26px;
-  padding-top: 16px;
+  margin-top: 18px;
+  padding-top: 12px;
   border-top: 1px solid var(--studio-pink);
 }
 
@@ -112,6 +112,8 @@
 
 .services-feature-photo {
   grid-area: image;
+  width: min(100%, 470px);
+  justify-self: center;
   min-width: 0;
   margin: 0;
 }
@@ -119,12 +121,9 @@
 .services-feature-photo img {
   width: 100%;
   height: auto;
-  aspect-ratio: 4 / 5;
+  display: block;
+  aspect-ratio: 1;
   object-fit: cover;
-}
-
-:is(#weddings, #celebrations) .services-feature-photo img {
-  aspect-ratio: auto;
 }
 
 .services-feature-photo figcaption {
@@ -149,9 +148,5 @@
     grid-template-areas: "copy" "image";
     gap: 24px;
     scroll-margin-top: 34px;
-  }
-
-  .services-feature-photo img {
-    aspect-ratio: 4 / 4.5;
   }
 }
