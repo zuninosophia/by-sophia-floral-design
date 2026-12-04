@@ -141,6 +141,43 @@
   margin-top: 20px;
 }
 
+@media (min-width: 751px) {
+  .services-features {
+    max-width: none;
+    padding-inline: 0;
+  }
+
+  .services-feature {
+    grid-template-columns: minmax(0, 47fr) minmax(0, 53fr);
+  }
+
+  .services-feature--reverse {
+    grid-template-columns: minmax(0, 53fr) minmax(0, 47fr);
+  }
+
+  .services-feature-copy {
+    margin-inline-end: 6vw;
+  }
+
+  .services-feature--reverse .services-feature-copy {
+    justify-self: end;
+    margin-inline: 6vw 0;
+  }
+
+  .services-feature-photo {
+    width: 100%;
+  }
+
+  .services-feature-photo img {
+    aspect-ratio: 5 / 4;
+    max-height: 480px;
+  }
+
+  .services-feature-photo figcaption {
+    padding-inline: 6vw 0;
+  }
+}
+
 @media (max-width: 750px) {
   .services-feature,
   .services-feature--reverse {
