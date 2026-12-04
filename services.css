@@ -10,8 +10,8 @@
 }
 
 .services-page-intro {
-  padding-top: clamp(74px, 10vw, 148px);
-  padding-bottom: clamp(68px, 9vw, 134px);
+  padding-top: clamp(44px, 4.4vw, 76px);
+  padding-bottom: clamp(32px, 3vw, 54px);
   text-align: center;
 }
 
