@@ -72,7 +72,7 @@
 .investment-list dl div, .investment-prices dl div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 16px; padding: 8px 0; }
 .investment-list dd, .investment-prices dd { margin: 0; text-align: right; }
 .investment-context { margin-top: 20px; max-width: 44rem; }
-.celebrations-hero { padding-block: clamp(44px, 6vw, 84px); }
+.floral-page-hero.celebrations-hero { padding-block-end: clamp(28px, 4vw, 58px); }
 .celebrations-hero h1 { font-size: clamp(38px, 7.4vw, 96px); text-wrap: balance; }
 .celebrations-stories { max-width: 77rem; border-top: 0; padding-block: 0 clamp(48px, 7vw, 88px); }
 .celebrations-stories > .investment-intro {
@@ -114,6 +114,8 @@
 .investment-story-facts dd { margin: 5px 0 0; font-size: .88rem; }
 .investment-story-notes h3 { font: 400 1.24rem/1.25 Alice, Georgia, serif; margin: 14px 0 4px; }
 .investment-story-notes p:not(.eyebrow) { margin: 0; font-size: .9rem; line-height: 1.65; }
+.investment-story-notes ul { margin: 0; padding-inline-start: 1.2em; font-size: .9rem; line-height: 1.65; }
+.investment-story-notes li + li { margin-top: 7px; }
 .investment-story-notes + .text-link { margin-top: 18px; }
 .celebrations-inquiry { padding-block: clamp(60px, 8vw, 90px); }
 .investment-blush { background: var(--studio-pink); color: var(--ink); }
