@@ -66,20 +66,9 @@
 .investment-context { margin-top: 20px; max-width: 44rem; }
 .investment-story { align-items: center; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .investment-story + .investment-story { margin-top: 48px; }
-.investment-story img { aspect-ratio: 5 / 4; }
+.investment-story > figure { width: 100%; max-width: 460px; justify-self: center; }
+.investment-story > figure > img { display: block; height: auto; aspect-ratio: auto; }
 .pelusa-feature-photo { filter: brightness(1.08) contrast(1.04); }
-@media (width > 750px) {
-  .investment-story > figure { position: relative; align-self: stretch; }
-  .investment-story > figure > img {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    aspect-ratio: auto;
-    object-fit: cover;
-    object-position: center 62%;
-  }
-}
 .investment-story .eyebrow { font-size: .65rem; }
 .investment-story h3 { font-size: clamp(32px, 3.7vw, 48px); }
 .investment-story-facts {
