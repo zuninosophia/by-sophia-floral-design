@@ -126,6 +126,8 @@
   object-fit: cover;
 }
 
+#celebrations .services-feature-photo img { object-position: center 72%; }
+
 .services-feature-photo figcaption {
   margin-top: 10px;
   font-size: .75rem;
