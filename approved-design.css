@@ -215,8 +215,7 @@ html{scroll-padding-top:88px!important}
 
 /* Original TAN Pearl lettering, outlined from the owner's font so the design
    displays consistently without a missing webfont asset. */
-.editorial-break-copy p em.tan-vector,
-.amore-page .detail-cta h2 em.tan-vector{
+.editorial-break-copy p em.tan-vector{
   display:block!important;
   font-size:inherit!important;
   line-height:1!important;
@@ -234,18 +233,8 @@ html{scroll-padding-top:88px!important}
   object-position:left center!important;
   filter:none!important;
 }
-.amore-page .detail-cta h2 em.tan-vector img{
-  display:block!important;
-  width:clamp(310px,46vw,570px)!important;
-  max-width:88vw!important;
-  height:auto!important;
-  aspect-ratio:auto!important;
-  object-fit:contain!important;
-  margin:0 auto!important;
-}
 @media(max-width:700px){
   .editorial-break-copy p em.tan-vector img{width:76vw!important;max-width:76vw!important}
-  .amore-page .detail-cta h2 em.tan-vector img{width:82vw!important;max-width:82vw!important}
 }
 /* Smaller, more natural founder signature and quieter Alice footer. */
 .about-copy .signature{
