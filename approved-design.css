@@ -613,3 +613,14 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   background-position: center, 23% 28%;
   background-repeat: no-repeat;
 }
+
+/* Centre the homepage FAQ as a single column. */
+.faq-section.section-wrap {
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 42px);
+  padding-block: clamp(38px, 6vw, 76px);
+}
+.faq-section .faq-intro { text-align: center; }
+.faq-section .faq-intro > .eyebrow { margin-bottom: 12px; }
+.faq-section .faq-intro h2 { font-size: clamp(40px, 5.5vw, 62px); text-wrap: balance; }
+.faq-section .faq-list { width: min(100%, 720px); justify-self: center; }
