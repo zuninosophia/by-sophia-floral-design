@@ -180,7 +180,12 @@
   }
 
   .services-feature-photo {
-    width: 100%;
+    width: calc(100% - 6vw);
+    justify-self: end;
+  }
+
+  .services-feature--reverse .services-feature-photo {
+    justify-self: start;
   }
 
   .services-feature-photo img {
@@ -188,9 +193,6 @@
     max-height: 480px;
   }
 
-  .services-feature-photo figcaption {
-    padding-inline: 6vw 0;
-  }
 }
 
 @media (max-width: 750px) {
