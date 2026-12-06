@@ -68,7 +68,8 @@
   align-items: center;
   gap: clamp(28px, 5vw, 76px);
   padding-block: clamp(26px, 3.5vw, 50px);
-  border-top: 1px solid var(--line);
+  position: relative;
+  border-top: 1px solid transparent;
   scroll-margin-top: 14px;
 }
 
@@ -77,8 +78,20 @@
 }
 
 .services-feature:last-child {
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid transparent;
 }
+
+.services-feature::before,
+.services-feature:last-child::after {
+  content: "";
+  position: absolute;
+  inset-inline: 6%;
+  border-top: 1px solid var(--line);
+  pointer-events: none;
+}
+
+.services-feature::before { top: -1px; }
+.services-feature:last-child::after { bottom: -1px; }
 
 .services-feature-copy {
   grid-area: copy;
