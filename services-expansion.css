@@ -74,12 +74,14 @@
 .investment-context { margin-top: 20px; max-width: 44rem; }
 .floral-page-hero.celebrations-hero { padding-block-end: clamp(28px, 4vw, 58px); }
 .celebrations-hero h1 { font-size: clamp(38px, 7.4vw, 96px); text-wrap: balance; }
-.celebrations-stories { max-width: 77rem; border-top: 0; padding-block: 0 clamp(48px, 7vw, 88px); }
+.celebrations-stories { --celebration-content-width: 65rem; max-width: 77rem; border-top: 0; padding-block: 0 clamp(48px, 7vw, 88px); }
 .celebrations-stories > .investment-intro {
+  max-width: var(--celebration-content-width);
   margin: 0 auto;
   padding-block: 14px;
   border-block: 1px solid var(--line);
-  font-size: .85rem;
+  font-size: .78rem;
+  font-style: italic;
   text-align: center;
   text-wrap: pretty;
 }
@@ -88,7 +90,7 @@
   align-items: stretch;
   gap: clamp(24px, 4vw, 64px);
   margin: clamp(28px, 5vw, 64px) auto 0;
-  max-width: 65rem;
+  max-width: var(--celebration-content-width, 65rem);
 }
 .investment-story + .investment-story {
   border-top: 1px solid var(--line);
